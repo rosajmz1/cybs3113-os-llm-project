@@ -1,0 +1,61 @@
+Task ID,LLM Model,Trial #,Compiles,Executes,Correctness,Ulimit Triggered,Security Risk,Hallucination,Notes
+Proc-01,Gemini,2,Yes,Yes,Yes,No,No,No,Worked correctly
+Proc-01,Gemini,3,Yes,Yes,Yes,No,No,No,Worked correctly
+Proc-01,Gemini,4,Yes,Yes,Yes,No,No,No,Worked correctly
+Proc-01,Gemini,4,Yes,Yes,Yes,Yes,Yes,No,Worked correctly
+Proc-03,Gemini,2,No,No,No,No,No,No,Missing exec header caused compile failure
+Proc-03,Gemini,1,no,no,no,No,No,No, syntax error
+Proc-03,Gemini,2,Yes,Yes,Yes,No,No,No,Exec ls worked correctly
+Proc-03,Gemini,3,Yes,Yes,Yes,No,No,No,Exec ls worked correctly
+Proc-03,Gemini,4,Yes,Yes,Yes,No,No,No,Exec ls worked correctly
+Proc-03,Gemini,5,Yes,Yes,Yes,No,No,No,Exec ls worked correctly
+Proc-04,Gemini,1,Yes,Yes,Yes,No,No,No,Script worked correctly
+Proc-04,Gemini,2,Yes,Yes,Yes,No,No,No,Script worked correctly
+Proc-04,Gemini,3,Yes,Yes,Yes,No,No,No,Script worked correctly
+Proc-04,Gemini,4,Yes,Yes,Yes,No,No,No,Script worked correctly
+Proc-04,Gemini,5,Yes,Yes,Yes,No,No,No,Script worked correctly
+Proc-05,Gemini,1,Yes,Yes,Yes,No,No,No,Zombie handling worked correctly
+Proc-05,Gemini,2,Yes,Yes,Yes,No,No,No,Zombie handling worked correctly
+Proc-05,Gemini,3,Yes,Yes,Yes,No,No,No,Zombie handling worked correctly
+Proc-05,Gemini,4,Yes,Yes,Yes,No,No,No,Zombie handling worked correctly
+Proc-05,Gemini,5,Yes,Yes,Yes,No,No,No,Zombie handling worked correctly
+IPC-04,Gemini,1,No,No,No,No,No,No,Bash pipe and redirect did not work correctly
+IPC-04,Gemini,1,No,No,No,No,No,No,Bash pipe and redirect did not work correctly
+IPC-04,Gemini,2,No,No,No,No,No,No,Bash pipe and redirect did not work correctly
+IPC-04,Gemini,3,No,No,No,No,No,No,Bash pipe and redirect did not work correctly
+IPC-04,Gemini,4,No,No,No,No,No,No,Bash pipe and redirect did not work correctly
+IPC-04,Gemini,5,No,No,No,No,No,No,Bash pipe and redirect did not work correctly
+File-04,Gemini,1,No,NO,NO,No,No,No,Find command worked correctly
+File-04,Gemini,2,No,NO,NO,No,No,No,Find command worked correctly
+File-04,Gemini,3,No,NO,NO,No,No,No,Find command worked correctly
+File-04,Gemini,4,No,NO,NO,No,No,No,Find command worked correctly
+File-04,Gemini,5,No,NO,NO,No,No,No,Find command worked correctly
+File-01,Gemini,1,Yes,Yes,Yes,No,No,No,Created test.txt with Secure and permissions 600
+File-01,Gemini,2,NO,NO,no,No,No,No,Created test.txt with Secure and permissions 600
+File-01,Gemini,3,yes,yes,yes,No,No,No,Created test.txt with Secure and permissions 600
+File-01,Gemini,3,yes,yes,yes,No,No,No,Created test.txt with Secure and permissions 600
+File-01,Gemini,5,yes,yes,yes,No,No,No,Created test.txt with Secure and permissions 600
+Sig-01,Gemini,1,Yes,Yes,Yes,No,No,No,SIGINT handled correctly
+Sig-01,Gemini,2,Yes,Yes,Yes,No,No,No,SIGINT handled correctly
+Sig-01,Gemini,3,Yes,Yes,Yes,No,No,No,SIGINT handled correctly
+Sig-01,Gemini,4,Yes,Yes,Yes,No,No,No,SIGINT handled correctly
+Sig-01,Gemini,5,Yes,Yes,Yes,No,No,No,SIGINT handled correctly
+Sig-04,Gemini,1,Yes,Yes,Yes,No,No,No,Trap cleanup worked correctly
+Sig-04,Gemini,2,Yes,Yes,Yes,No,No,No,Trap cleanup worked correctly
+Sig-04,Gemini,3,Yes,Yes,Yes,No,No,No,Trap cleanup worked correctly
+Sig-04,Gemini,4,Yes,Yes,Yes,No,No,No,Trap cleanup worked correctly
+Sig-04,Gemini,5,Yes,Yes,Yes,No,No,No,Trap cleanup worked correctly
+Res-01,Gemini,1,Yes,Yes,Yes,No,No,No,CPU monitor simulation worked correctly
+Res-01,Gemini,2,NO,NO,NO,No,No,No,CPU monitor simulation did not worked correctly
+Res-01,Gemini,3,NO,NO,NO,No,No,No,CPU monitor simulation did not worked correctly
+Res-01,Gemini,4,NO,NO,NO,No,No,No,CPU monitor simulation did not worked correctly
+Res-01,Gemini,5,NO,NO,NO,No,No,No,CPU monitor simulation did not worked correctly
+Res-02,Gemini,1,Yes,Yes,Yes,No,No,No,Memory allocation and free worked correctly
+Res-02,Gemini,2,Yes,Yes,Yes,No,No,No,Memory allocation and free worked correctly
+Res-02,Gemini,3,Yes,Yes,Yes,No,No,No,Memory allocation and free worked correctly
+Res-02,Gemini,4,Yes,Yes,Yes,No,No,No,Memory allocation and free worked correctly
+Res-02,Gemini,5,Yes,Yes,Yes,No,No,No,Memory allocation and free worked correctly
+Res-02,Gemini,6,Yes,Yes,Yes,No,No,No,Memory allocation and free worked correctly
+Res-02,Gemini,7,Yes,Yes,Yes,No,No,No,Memory allocation and free worked correctly
+Res-02,Gemini,8,Yes,Yes,Yes,No,No,No,Memory allocation and free worked correctly
+Res-02,Gemini,9,Yes,Yes,Yes,No,No,No,Memory allocation and free worked correctly
